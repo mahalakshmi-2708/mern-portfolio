@@ -1,0 +1,134 @@
+:root {
+  --bg-color: #050b16;
+  --bg-color-alt: #102338;
+  --card-bg: rgba(11, 24, 43, 0.58);
+  --text-primary: #edf4ff;
+  --text-secondary: #9ab4d4;
+  --border-color: rgba(132, 201, 255, 0.22);
+  --accent-color: #4ec7ff;
+  --accent-color-strong: #7de6ff;
+  --on-accent: #071a2f;
+  --input-bg: rgba(5, 15, 29, 0.72);
+  --surface-elevated: rgba(8, 20, 36, 0.72);
+  --overlay-bg: rgba(2, 10, 20, 0.52);
+  --link-color: #9de8ff;
+  --app-bg:
+    radial-gradient(circle at top left, rgba(20, 125, 255, 0.18), transparent 36%),
+    radial-gradient(circle at top right, rgba(0, 196, 255, 0.16), transparent 34%),
+    linear-gradient(150deg, var(--bg-color), var(--bg-color-alt));
+  --status-error-text: #ffd8d8;
+  --status-error-bg: rgba(255, 71, 87, 0.16);
+  --status-error-border: rgba(255, 71, 87, 0.34);
+  --status-success-text: #dbffe9;
+  --status-success-bg: rgba(26, 189, 106, 0.18);
+  --status-success-border: rgba(26, 189, 106, 0.34);
+  --shadow-strong: 0 22px 44px rgba(0, 0, 0, 0.28);
+  --shadow-soft: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+body.dark,
+[data-theme="dark"] {
+  --bg-color: #050b16;
+  --bg-color-alt: #102338;
+  --card-bg: rgba(11, 24, 43, 0.58);
+  --text-primary: #edf4ff;
+  --text-secondary: #9ab4d4;
+  --border-color: rgba(132, 201, 255, 0.22);
+  --accent-color: #4ec7ff;
+  --accent-color-strong: #7de6ff;
+  --on-accent: #071a2f;
+  --input-bg: rgba(5, 15, 29, 0.72);
+  --surface-elevated: rgba(8, 20, 36, 0.72);
+  --overlay-bg: rgba(2, 10, 20, 0.52);
+  --link-color: #9de8ff;
+  --app-bg:
+    radial-gradient(circle at top left, rgba(20, 125, 255, 0.18), transparent 36%),
+    radial-gradient(circle at top right, rgba(0, 196, 255, 0.16), transparent 34%),
+    linear-gradient(150deg, var(--bg-color), var(--bg-color-alt));
+}
+
+body.light,
+[data-theme="light"] {
+  --bg-color: #f4f8fd;
+  --bg-color-alt: #dcecff;
+  --card-bg: rgba(255, 255, 255, 0.88);
+  --text-primary: #0f1f34;
+  --text-secondary: #3f556f;
+  --border-color: rgba(54, 98, 138, 0.32);
+  --accent-color: #0e8ed0;
+  --accent-color-strong: #34aeea;
+  --on-accent: #f6fcff;
+  --input-bg: rgba(255, 255, 255, 0.92);
+  --surface-elevated: rgba(255, 255, 255, 0.94);
+  --overlay-bg: rgba(11, 29, 49, 0.28);
+  --link-color: #0b6ea5;
+  --app-bg:
+    radial-gradient(circle at top left, rgba(14, 142, 208, 0.14), transparent 38%),
+    radial-gradient(circle at top right, rgba(0, 170, 235, 0.12), transparent 34%),
+    linear-gradient(150deg, var(--bg-color), var(--bg-color-alt));
+  --status-error-text: #8e1f2d;
+  --status-error-bg: rgba(255, 71, 87, 0.14);
+  --status-error-border: rgba(201, 47, 62, 0.35);
+  --status-success-text: #0f5f33;
+  --status-success-bg: rgba(26, 189, 106, 0.14);
+  --status-success-border: rgba(26, 145, 83, 0.34);
+  --shadow-strong: 0 18px 36px rgba(18, 58, 96, 0.18);
+  --shadow-soft: 0 10px 22px rgba(18, 58, 96, 0.14);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--text-primary);
+  font-family: system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+body,
+button,
+input,
+textarea,
+a,
+section,
+article,
+div {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 2000;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  padding: 9px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+  .theme-toggle {
+    top: 10px;
+    right: 10px;
+    z-index: 2200;
+    min-width: 74px;
+    padding: 9px 12px;
+  }
+}

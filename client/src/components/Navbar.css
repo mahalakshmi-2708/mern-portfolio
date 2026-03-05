@@ -1,0 +1,21 @@
+/* Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, var(--accent-color), var(--accent-color-strong));
+  padding: 10px 20px;
+  color: var(--on-accent);
+  font-weight: bold;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.nav-links a {
+  color: var(--on-accent);
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}

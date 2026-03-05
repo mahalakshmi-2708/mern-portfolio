@@ -1,0 +1,78 @@
+/* ===== Main container ===== */
+.portfolio-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  background: linear-gradient(150deg, var(--bg-color), var(--bg-color-alt));
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-primary);
+}
+
+/* ===== Heading ===== */
+.portfolio-container h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  animation: slideInTitle 0.7s forwards;
+}
+
+/* ===== Portfolio cards ===== */
+.portfolio-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--border-color);
+  padding: 25px 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 550px;
+  transition: 0.3s;
+  cursor: pointer;
+  animation: fadeIn 0.7s forwards;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px color-mix(in srgb, var(--accent-color) 38%, transparent);
+}
+
+/* ===== Portfolio details ===== */
+.portfolio-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.portfolio-card p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+/* ===== Resume download link ===== */
+.resume-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 12px;
+  background: linear-gradient(90deg, var(--accent-color), var(--accent-color-strong));
+  color: var(--on-accent);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.resume-link:hover {
+  filter: brightness(0.95);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInTitle {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
